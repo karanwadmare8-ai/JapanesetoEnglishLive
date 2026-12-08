@@ -1,0 +1,9 @@
+capture-system-or-process-audio[numpy]
+numpy
+PyQt6
+tqdm
+huggingface-hub
+tokenizers
+ctranslate2
+# faster-whisper is installed separately with --no-deps (see README),
+# because it pulls in onnxruntime, which has no Python 3.15 wheel yet.
